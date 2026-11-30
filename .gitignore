@@ -1,0 +1,26 @@
+# Python 运行自动生成的缓存文件
+__pycache__/
+*.pyc
+*.pyo
+
+# 本地保存的聊天会话数据
+session_data/
+
+# 环境密钥文件（提前兜底，防止后续用.env存密钥时泄露）
+.env
+.env.local
+
+# 项目里的图片素材
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+
+# IDE编辑器配置文件（不同电脑不通用，无需上传）
+.vscode/
+.idea/
+
+# 鐜鍙橀噺鏂囦欢鐨勫叾浠栧彉浣擄紙濡?.env.production锛夛紝淇濈暀绀轰緥鏂囦欢
+.env.*
+!.env.example
